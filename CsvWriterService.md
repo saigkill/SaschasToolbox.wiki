@@ -3,6 +3,7 @@ The CsvWriterService offers the possibility of passing any list model in order t
 # Usage
 
 ## Instantiation in a class
+
 ```csharp
 private void YourMethod()
 {
@@ -14,6 +15,7 @@ await service,Write(model, pathWithFilename);
 ```
 
 ## Application after dependency injection
+
 ```csharp
 private void YourMethod()
 {
